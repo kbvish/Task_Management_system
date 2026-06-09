@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  --color-brand-50: #f4f5ff;
+  --color-brand-100: #ebedff;
+  --color-brand-200: #dcdffd;
+  --color-brand-300: #c1c7fb;
+  --color-brand-400: #9da6f7;
+  --color-brand-500: #747df2;
+  --color-brand-600: #4f53ea;
+  --color-brand-700: #3e3fd5;
+  --color-brand-800: #3434ad;
+  --color-brand-900: #2f2f8a;
+  --color-brand-950: #1b1a51;
+}
+
+:root {
+  font-family: var(--font-sans);
+  background-color: #0f172a; /* Slate 900 background */
+  color: #f8fafc; /* Slate 50 text */
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #090d16;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Custom scrollbar styling for kanban board and sidebar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}

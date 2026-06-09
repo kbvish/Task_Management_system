@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Vite cache
+frontend/.vite/
+
+# Node modules
+frontend/node_modules/
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
